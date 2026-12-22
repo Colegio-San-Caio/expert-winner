@@ -1,0 +1,10 @@
+# TRAC Language Program (Macro processing and string evaluation)
+# TRAC primitive forms: #(fn,arg)
+# Define macro form for Oeneye pipeline
+#(as,mosfetq_macro,MOSFETQ OENEYE ISMS SECURE PIPELINE v41)
+#(as,transform_macro,#(cc,OENEYE,SECURE_NODE))
+# Execution
+#(print,=== TRAC MACRO PROCESSOR ===)
+#(print,Macro Definition: mosfetq_macro)
+#(print,Macro Definition: transform_macro)
+#(print,TRAC Execution Complete.)

@@ -1,0 +1,11 @@
+# COMIT Program: Rule-based string/symbol manipulation
+# Syntax: rule-name) condition = action
+START) $0 = "MOSFETQ", "OENEYE", "ISMS"
+       PRINT "=== COMIT RULE-BASED ENGINE ==="
+       PRINT "Initial Workspace: " $0
+       
+TRANSFORM) $0 = "MOSFETQ", "SECURE_NODE", "ISMS", "CERTIFIED"
+           PRINT "Applied Production Rules."
+           PRINT "Updated Workspace: " $0
+           STOP
+END

@@ -1,0 +1,22 @@
+# MIT Chaosnet Protocol Definition
+# Node 1: AI (MIT AI Lab)
+# Node 2: ML (MIT LCS / Mathlab)
+# Node 3: OENEYE (Oeneye ISMS Gateway)
+
+[ROUTER]
+SUBNET = 0o0400
+GATEWAY = OENEYE (Node 0o377)
+
+[PACKET_TYPES]
+RFC = 1 # Request For Connection
+ANS = 2 # Answer
+SNS = 3 # Sense
+STS = 4 # Status
+DAT = 5 # Data
+CLS = 6 # Close
+LOS = 7 # Loss
+
+[ROUTE_TABLE]
+0o01 -> AI.LISP.MIT.EDU
+0o02 -> ML.MATH.MIT.EDU
+0o377 -> OENEYE.ISMS.SECURE

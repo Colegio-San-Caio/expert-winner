@@ -1,0 +1,17 @@
+* SNOBOL4 Program: String pattern matching and Oeneye ISMS integrity check
+        input_str = "MOSFETQ OENEYE ISMS SECURE PIPELINE v41"
+        output("output")
+        
+        output("=== SNOBOL4 PATTERN MATCHING & TRANSFORMATION ===")
+        output("Input String: " input_str)
+        
+* Pattern match for MOSFETQ
+        input_str BREAK(" ") . prefix REM . suffix
+        output("Parsed Prefix: " prefix)
+        output("Parsed Suffix: " suffix)
+        
+* Substitution / Replacement
+        input_str "OENEYE" = "SECURE_NODE"
+        output("Transformed: " input_str)
+        output("SNOBOL4 Execution Complete.")
+end
